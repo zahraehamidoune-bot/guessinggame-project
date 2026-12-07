@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+bash guessinggame.sh#!/usr/bin/env bash
 
 get_file_count() {
     local count
